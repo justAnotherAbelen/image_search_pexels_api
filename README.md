@@ -6,4 +6,5 @@
 - Create .env file
 - Add API key into .env
 - dotenv()
-
+- npm run dev
+  
