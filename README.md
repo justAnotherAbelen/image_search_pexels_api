@@ -1,4 +1,5 @@
 # This is my first project using typescrypt with react
+- it focus on type and strongly focus object and only return focus object or type
 
 # How to use : 
 - Get pexels API key
